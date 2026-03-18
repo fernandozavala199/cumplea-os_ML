@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feliz Cumpleaños ❤️</title>
+
+    <style>
+        body {
+            background: linear-gradient(135deg, #f8c8c8, #ffc0cb);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 25px;
+            text-align: center;
+            box-shadow: 0px 10px 40px rgba(0,0,0,0.15);
+            max-width: 600px;
+            width: 100%;
+        }
+
+        .title {
+            color: #c2185b;
+            font-size: 28px;
+            font-weight: bold;
+            margin-top: 10px;
+        }
+
+        .subtitle {
+            font-size: 16px;
+            color: #444;
+            margin: 15px 0;
+            line-height: 1.4;
+        }
+
+        /* Nueva cuadrícula para las 5 fotos */
+        .images-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+            gap: 12px;
+            margin-top: 20px;
+        }
+
+        .images-grid img {
+            width: 100%;
+            aspect-ratio: 1 / 1;
+            object-fit: cover;
+            border-radius: 12px;
+            box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .images-grid img:hover {
+            transform: scale(1.05);
+        }
+
+        .cake {
+            font-size: 50px;
+        }
+
+        strong {
+            color: #c2185b;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <div class="cake">🎂</div>
+
+        <div class="title">
+            Feliz Cumpleaños Galán del esfero ❤️
+        </div>
+
+        <div class="subtitle">
+            Dios te bendiga siempre y que cumplas muchos más. <br>
+            <strong>Con cariño, tu amigo Fernando el amigo fiel 💖</strong>
+        </div>
+
+        <div class="images-grid">
+            <img src="https://i.postimg.cc/JzwbDp49/image.png" alt="Foto 1">
+            <img src="https://i.postimg.cc/MTGR24dt/image.png" alt="Foto 2">
+            <img src="https://i.postimg.cc/wMCsNBHR/image.png" alt="Foto 3">
+            <img src="https://i.postimg.cc/sfqWqTSD/image.png" alt="Foto 4">
+            <img src="https://i.postimg.cc/y8zZYWLH/image.png" alt="Foto 5">
+        </div>
+    </div>
+
+</body>
+</html>
+</html>
